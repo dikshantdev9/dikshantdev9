@@ -1,29 +1,15 @@
-
-
-\<div align="center">
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=180&color=0:09090B,50:1D4ED8,100:09090B&section=header&text=DIKSHANT&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Intelligent%20Digital%20Solutions&descSize=16&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&height=180\&color=0:09090B,50:1D4ED8,100:09090B\&section=header\&text=DIKSHANT\&fontSize=50\&fontColor=FFFFFF\&fontAlignY=38\&desc=Building%20Intelligent%20Digital%20Solutions\&descSize=16\&descAlignY=60)" width="100%"/>
+![DIKSHANT Header](https://capsule-render.vercel.app/api?type=waving&height=180&color=0:09090B,50:1D4ED8,100:09090B&section=header&text=DIKSHANT&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%7C%20Full%20Stack%20%7C%20Data%20Analytics&descSize=16&descAlignY=60)
 
 # 👋 Hi, I'm Dikshant Gaikwad
 
-### AI-Powered Data Analytics • Full Stack Developer • Computer Engineering Student
+### 🤖 AI Enthusiast | 🌐 Full Stack Developer | 📊 Data Analytics
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=850&lines=Exploring+Artificial+Intelligence+%F0%9F%A4%96;Building+Full+Stack+Applications+%F0%9F%8C%90;AI-Powered+Data+Analytics+%F0%9F%93%8A;Turning+Data+into+Insights;Turning+Ideas+into+Real-World+Solutions+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&duration=3000\&pause=1000\&color=3B82F6\&center=true\&vCenter=true\&width=850\&lines=Exploring+Artificial+Intelligence+%F0%9F%A4%96;Building+Full+Stack+Applications+%F0%9F%8C%90;AI-Powered+Data+Analytics+%F0%9F%93%8A;Turning+Data+into+Insights;Turning+Ideas+into+Real-World+Solutions+%F0%9F%9A%80)" />
+![Typing Animation](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=850&lines=Exploring+Artificial+Intelligence;Building+Full+Stack+Applications;AI-Powered+Data+Analytics;Turning+Data+into+Insights;Building+Real-World+Solutions)
 
-\<br/>
+![Profile Views](https://komarev.com/ghpvc/?username=dikshantdev9&label=Profile%20Views&color=2563EB&style=for-the-badge)
 
-\<img src="[https://komarev.com/ghpvc/?username=dikshantdev9&label=Profile%20Views&color=2563EB&style=for-the-badge](https://komarev.com/ghpvc/?username=dikshantdev9\&label=Profile%20Views\&color=2563EB\&style=for-the-badge)" />
-
-\<br/>\<br/>
-
-\<a href="[https://github.com/dikshantdev9](https://github.com/dikshantdev9)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\<a href="[https://linkedin.com/in/dikshantgaikwad/](https://linkedin.com/in/dikshantgaikwad/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dikshantdev9)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dikshantgaikwad/)
 
 ---
 
@@ -35,35 +21,35 @@ location: Pune, Maharashtra, India
 education: B.E. Computer Engineering
 graduation: 2028
 
-roles:
-  - AI Enthusiast
-  - Full Stack Developer
-  - Data Analytics Enthusiast
+focus:
+  - Artificial Intelligence
+  - Full Stack Development
+  - AI-Powered Data Analytics
 
 interests:
-  - Artificial Intelligence
-  - AI-Powered Data Analytics
-  - Full Stack Development
+  - Python Development
+  - Data Analysis
   - Data Visualization
+  - Web Application Development
   - Problem Solving
 
 currently_learning:
-  - Python for Data Analytics
-  - AI Integration
-  - Data Visualization
+  - AI-Powered Data Analytics
+  - Python for Data Analysis
   - Advanced Web Development
+  - AI Integration
 
-goal: >
-  Build intelligent applications and transform
-  data into meaningful insights through technology.
+mission: >
+  Build intelligent applications, develop useful
+  software solutions, and transform data into insights.
 ```
 
 ## 🚀 What I Do
 
 - 🤖 **Artificial Intelligence:** Exploring AI-powered applications and intelligent solutions.
-- 📊 **Data Analytics:** Transforming raw data into meaningful insights and visualizations.
-- 🌐 **Full Stack Development:** Building responsive web applications and backend systems.
-- 🐍 **Python Development:** Developing practical solutions using Python.
+- 📊 **Data Analytics:** Working with data to discover patterns and meaningful insights.
+- 🌐 **Full Stack Development:** Developing frontend and backend applications.
+- 🐍 **Python Development:** Building practical solutions using Python.
 - 🧠 **Problem Solving:** Improving programming and analytical skills.
 
 ---
@@ -72,32 +58,47 @@ goal: >
 
 ### 💻 Programming Languages
 
-\<img src="[https://skillicons.dev/icons?i=python,cpp,java,js,php&theme=dark](https://skillicons.dev/icons?i=python,cpp,java,js,php\&theme=dark)" />
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
 ### 🌐 Frontend Development
 
-\<img src="[https://skillicons.dev/icons?i=html,css,react&theme=dark](https://skillicons.dev/icons?i=html,css,react\&theme=dark)" />
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 ### ⚙️ Backend Development
 
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,flask&theme=dark](https://skillicons.dev/icons?i=nodejs,express,flask\&theme=dark)" />
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
 ### 🗄️ Databases
 
-\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,firebase,sqlite&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb,firebase,sqlite\&theme=dark)" />
+![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-### 📊 Data Analytics & AI
+### 🤖 AI & Data Analytics
 
-\<img src="[https://skillicons.dev/icons?i=python,jupyter&theme=dark](https://skillicons.dev/icons?i=python,jupyter\&theme=dark)" />
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![AI Integration](https://img.shields.io/badge/AI_Integration-7C3AED?style=for-the-badge)
+![Data Analytics](https://img.shields.io/badge/Data_Analytics-2563EB?style=for-the-badge)
+![Data Visualization](https://img.shields.io/badge/Data_Visualization-0891B2?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-16A34A?style=for-the-badge)
 
+### 🔧 Development Tools
 
-
-\
-
-
-### 🔧 Tools & Technologies
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,androidstudio&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,androidstudio\&theme=dark)" />
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 
 ---
 
@@ -105,16 +106,14 @@ goal: >
 
 ### 🤖 CareerPilot AI – Job Application Agent
 
-An AI-powered project focused on simplifying and improving the job application process.
+An AI-powered project focused on simplifying job application workflows.
 
 - AI-assisted job application workflows
 - Intelligent career assistance
-- Automation-oriented development
-- Modern application development
+- Application process automation
+- AI-powered functionality
 
-**Tech Focus:** Python | AI | Full Stack Development
-
----
+**Focus:** AI | Python | Application Development
 
 ### ⛽ Smart CNG Station Booking System
 
@@ -124,17 +123,17 @@ A full-stack platform designed to simplify CNG station booking and management us
 - QR code-based booking validation
 - Station availability management
 - Separate user, owner and worker portals
-- Booking and transaction management
+- Booking management
 
-**Tech Focus:** HTML | CSS | JavaScript | Firebase / SQL | QR Code
+**Tech Stack:** HTML | CSS | JavaScript | Firebase / SQL | QR Code
 
 ---
 
 ## 📊 AI-Powered Data Analytics
 
-I am exploring how Python and analytics can transform raw data into useful business insights.
+Exploring the combination of Artificial Intelligence, Python and Data Analytics to turn raw data into meaningful insights.
 
-**Areas of Interest:**
+**Areas of Interest**
 
 - Data Cleaning and Preprocessing
 - Exploratory Data Analysis (EDA)
@@ -170,63 +169,46 @@ I am exploring how Python and analytics can transform raw data into useful busin
 
 **Mobile Application Developer Intern – Sumago Infotech Pvt. Ltd.**
 
-- Worked on Android application development.
-- Used Java and Android Studio.
-- Explored Firebase integration.
-- Worked with Activities, Intents, UI/UX and debugging.
+- Android application development using Java.
+- Application development using Android Studio.
+- Firebase integration.
+- Worked with Activities and Intents.
+- UI/UX implementation and debugging.
 
 ---
 
 ## 📈 GitHub Analytics
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dikshantdev9&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=dikshantdev9&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=dikshantdev9\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)"/>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=dikshantdev9&theme=tokyonight&hide_border=true)
 
-\<img height="180" src="[https://github-readme-streak-stats.herokuapp.com/?user=dikshantdev9&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=dikshantdev9\&theme=tokyonight\&hide_border=true)"/>
-
-\<br/>
-
-\<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=dikshantdev9&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=dikshantdev9\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
-
-\</div>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dikshantdev9&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🏆 GitHub Trophies
 
-\<div align="center">
-
-\<img src="[https://github-profile-trophy.vercel.app/?username=dikshantdev9&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=dikshantdev9\&theme=tokyonight\&no-frame=true\&row=1\&column=6)"/>
-
-\</div>
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=dikshantdev9&theme=tokyonight&no-frame=true&row=1&column=6)
 
 ---
 
 ## 📊 Contribution Activity
 
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=dikshantdev9&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=dikshantdev9\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%"/>
-
-\</div>
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=dikshantdev9&theme=tokyo-night&hide_border=true&area=true)
 
 ---
 
 ## 🐍 Contribution Snake Animation
 
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/dikshantdev9/dikshantdev9/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/dikshantdev9/dikshantdev9/output/github-contribution-grid-snake-dark.svg)" width="100%"/>
-
-\</div>
+![Contribution Snake](https://raw.githubusercontent.com/dikshantdev9/dikshantdev9/output/github-contribution-grid-snake-dark.svg)
 
 ---
 
 ## 🎯 My Goals
 
 - 🚀 Build real-world AI-powered applications.
-- 📊 Improve my Data Analytics and visualization skills.
+- 📊 Improve Data Analytics and visualization skills.
 - 🌐 Develop scalable Full Stack applications.
 - 🤖 Explore AI integration in software development.
 - 💡 Contribute to open-source projects.
@@ -236,22 +218,14 @@ I am exploring how Python and analytics can transform raw data into useful busin
 
 ## 🤝 Let's Connect
 
-\<div align="center">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/dikshantgaikwad/)
 
-\<a href="[https://linkedin.com/in/dikshantgaikwad/](https://linkedin.com/in/dikshantgaikwad/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/> \</a>
-
-\<a href="[https://github.com/dikshantdev9](https://github.com/dikshantdev9)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)"/> \</a>
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/dikshantdev9)
 
 ---
-
-\<div align="center">
 
 ### 💡 "Turning Ideas into Innovation, and Data into Decisions."
 
 **Thanks for visiting my profile! Keep Learning. Keep Building. 🚀**
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&color=0:09090B,50:1D4ED8,100:09090B&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=120\&color=0:09090B,50:1D4ED8,100:09090B\&section=footer)" width="100%"/>
-
-\</div>
+![Footer](https://capsule-render.vercel.app/api?type=waving&height=120&color=0:09090B,50:1D4ED8,100:09090B&section=footer)

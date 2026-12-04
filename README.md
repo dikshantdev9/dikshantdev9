@@ -177,27 +177,6 @@ Exploring the combination of Artificial Intelligence, Python and Data Analytics 
 
 ---
 
-## 📈 GitHub Analytics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dikshantdev9&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=dikshantdev9&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dikshantdev9&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 🏆 GitHub Trophies
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=dikshantdev9&theme=tokyonight&no-frame=true&row=1&column=6)
-
----
-
-## 📊 Contribution Activity
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=dikshantdev9&theme=tokyo-night&hide_border=true&area=true)
-
----
 
 ## 🐍 Contribution Snake Animation
 
